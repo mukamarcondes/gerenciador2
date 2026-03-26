@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Home</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/dark-mode.css">
+</head>
+<body class="layout-documento">
+  <div class="doc-shell">
+    <aside id="sidePanelHome" class="doc-sidebar hidden">
+      <button class="doc-sidebar-link active" type="button">Home</button>
+      <button class="doc-sidebar-link" type="button" onclick="window.location.href='tab.html'">Numeros Disponiveis</button>
+      <button class="doc-sidebar-link" type="button" onclick="window.location.href='tab2.html'">Numeros Usados</button>
+      <button class="doc-sidebar-link" type="button" onclick="window.location.href='dashboards.html'">Dashboard</button>
+      <div class="doc-sidebar-footer">
+        <button id="btnSairHome" class="doc-sidebar-link" type="button">Sair</button>
+        <div id="docUserHome" class="doc-user-chip"></div>
+      </div>
+    </aside>
+
+    <div class="doc-main">
+      <header class="doc-topbar">
+        <button id="menuToggleHome" class="doc-menu-btn" type="button" aria-label="Abrir menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="doc-title-wrap">
+          <h1>Home</h1>
+        </div>
+
+        <div class="doc-logo-wrap theme-logo-wrap">
+          <img src="./img/1.png" alt="Conectel" class="theme-logo theme-logo-light">
+          <img src="./img/2.png" alt="Conectel" class="theme-logo theme-logo-dark">
+        </div>
+      </header>
+
+      <section class="home-nav-grid">
+        <button class="home-nav-card" type="button" onclick="window.location.href='tab.html'">
+          <strong>Numeros Disponiveis</strong>
+          <span>Cadastre, filtre e acompanhe os numeros livres.</span>
+        </button>
+        <button class="home-nav-card" type="button" onclick="window.location.href='tab2.html'">
+          <strong>Numeros Usados</strong>
+          <span>Gerencie responsaveis, empresa, status e historico.</span>
+        </button>
+        <button class="home-nav-card" type="button" onclick="window.location.href='dashboards.html'">
+          <strong>Dashboard</strong>
+          <span>Analise graficos, filtros e relatorios do sistema.</span>
+        </button>
+      </section>
+
+      <section class="home-summary-grid">
+        <div class="doc-stat-card">
+          <span id="homeCountLivre">0</span>
+          <p>Livres</p>
+        </div>
+        <div class="doc-stat-card">
+          <span id="homeCountReservado">0</span>
+          <p>Reservados</p>
+        </div>
+        <div class="doc-stat-card">
+          <span id="homeCountOcupado">0</span>
+          <p>Ocupados</p>
+        </div>
+        <div class="doc-stat-card">
+          <span id="homeCountUsados">0</span>
+          <p>Usados</p>
+        </div>
+      </section>
+
+      <section class="home-panels">
+        <div class="home-panel">
+          <div class="home-panel-head">
+            <h2>Resumo Rapido</h2>
+          </div>
+          <div id="homeResumoRapido" class="home-summary-list"></div>
+        </div>
+
+        <div class="home-panel">
+          <div class="home-panel-head">
+            <h2>Atividade Recente</h2>
+          </div>
+          <div id="homeRecentes" class="home-activity-list"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="./js/supabase.js"></script>
+  <script src="./js/home.js"></script>
+  <script src="./js/dark-mode.js"></script>
+</body>
+</html>
