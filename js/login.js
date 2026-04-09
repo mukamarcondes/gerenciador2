@@ -29,7 +29,7 @@ if (formLogin) {
     }
 
     const usuario = email.toLowerCase();
-    const validAdmin = usuario === "admin" && password === "admin123";
+    const validAdmin = usuario === "admin" && password === "123";
     const usuariosUser = {
       fabricio: "123",
       priscila: "priscila123"
